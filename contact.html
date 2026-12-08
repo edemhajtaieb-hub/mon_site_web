@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Adem · Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="haut">
+    <header class="entete">
+      <a class="logo" href="index.html">Adem HadjTaieb</a>
+      <div class="outils">
+        <button id="themeBtn" type="button" aria-label="Changer de thème">
+          🌙
+        </button>
+        <button id="menuBtn" type="button" aria-label="Ouvrir le menu">
+          ☰
+        </button>
+      </div>
+    </header>
+    <div class="cadre">
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul>
+          <li>
+            <a href="index.html"><span aria-hidden="true">🏠</span> Accueil</a>
+          </li>
+          <li>
+            <a href="parcours.html"
+              ><span aria-hidden="true">🎓</span> Parcours</a
+            >
+          </li>
+          <li>
+            <a href="competences.html"
+              ><span aria-hidden="true">🛠️</span> Compétences</a
+            >
+          </li>
+          <li>
+            <a href="stages.html"><span aria-hidden="true">💼</span> Stages</a>
+          </li>
+          <li>
+            <a href="evenements.html"
+              ><span aria-hidden="true">📅</span> Événements</a
+            >
+          </li>
+          <li>
+            <a href="matieres.html"
+              ><span aria-hidden="true">📚</span> Matières &amp; projets</a
+            >
+          </li>
+          <li>
+            <a href="passions.html"
+              ><span aria-hidden="true">🎮</span> Passions</a
+            >
+          </li>
+          <li>
+            <a href="quizz.html"><span aria-hidden="true">❓</span> Quizz</a>
+          </li>
+          <li>
+            <a href="contact.html" class="active" aria-current="page"
+              ><span aria-hidden="true">✉️</span> Contact</a
+            >
+          </li>
+          <li>
+            <a href="temoignage.html"
+              ><span aria-hidden="true">💬</span> Témoignage IIT</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <main>
+        <header class="titre-page">
+          <h1>Contactez-moi</h1>
+          <p>Une question, une idée ? Écrivez-moi.</p>
+        </header>
+        <section>
+          <form id="formContact">
+            <table border="1" width="60%" align="center" cellpadding="5">
+              <tr>
+                <td colspan="2" align="center"><b>Contactez-moi</b></td>
+              </tr>
+              <tr>
+                <td>Nom :</td>
+                <td><input type="text" id="nom" name="nom" /></td>
+              </tr>
+              <tr>
+                <td>Email :</td>
+                <td><input type="text" id="email" name="email" /></td>
+              </tr>
+              <tr>
+                <td>Sujet :</td>
+                <td><input type="text" id="sujet" name="sujet" /></td>
+              </tr>
+              <tr>
+                <td>Message :</td>
+                <td>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    cols="40"
+                  ></textarea>
+                </td>
+              </tr>
+              <tr>
+                <td colspan="2" align="center">
+                  <input
+                    type="submit"
+                    value="Envoyer"
+                    onclick="return verif()"
+                  />
+                </td>
+              </tr>
+            </table>
+          </form>
+        </section>
+      </main>
+    </div>
+    <footer class="pied">
+      <p>&copy; 2026 Adem · IIT · Programmation Web I</p>
+      <p><a href="#haut">↑ Retour en haut</a></p>
+    </footer>
+    <script src="app.js"></script>
+    <script src="contact.js"></script>
+  </body>
+</html>

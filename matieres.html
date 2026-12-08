@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matières & projets | Adem · Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="haut">
+    <header class="entete">
+      <a class="logo" href="index.html">Adem HadjTaieb</a>
+      <div class="outils">
+        <button id="themeBtn" type="button" aria-label="Changer de thème">
+          🌙
+        </button>
+        <button id="menuBtn" type="button" aria-label="Ouvrir le menu">
+          ☰
+        </button>
+      </div>
+    </header>
+    <div class="cadre">
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul>
+          <li>
+            <a href="index.html"><span aria-hidden="true">🏠</span> Accueil</a>
+          </li>
+          <li>
+            <a href="parcours.html"
+              ><span aria-hidden="true">🎓</span> Parcours</a
+            >
+          </li>
+          <li>
+            <a href="competences.html"
+              ><span aria-hidden="true">🛠️</span> Compétences</a
+            >
+          </li>
+          <li>
+            <a href="stages.html"><span aria-hidden="true">💼</span> Stages</a>
+          </li>
+          <li>
+            <a href="evenements.html"
+              ><span aria-hidden="true">📅</span> Événements</a
+            >
+          </li>
+          <li>
+            <a href="matieres.html" class="active" aria-current="page"
+              ><span aria-hidden="true">📚</span> Matières & projets</a
+            >
+          </li>
+          <li>
+            <a href="passions.html"
+              ><span aria-hidden="true">🎮</span> Passions</a
+            >
+          </li>
+          <li>
+            <a href="quizz.html"
+              ><span aria-hidden="true">❓</span> Quizz JavaScript</a
+            >
+          </li>
+          <li>
+            <a href="contact.html"
+              ><span aria-hidden="true">✉️</span> Contact</a
+            >
+          </li>
+          <li>
+            <a href="temoignage.html"
+              ><span aria-hidden="true">💬</span> Témoignage IIT</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <main>
+        <header class="titre-page">
+          <h1>Matières &amp; projets</h1>
+          <p>Ce que j'ai étudié et construit.</p>
+        </header>
+        <section>
+          <h2>Matières étudiées</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Cycle</th>
+                <th>Matières</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="semestre">Licence</td>
+                <td>Programmation mobile · Programmation Java · Analyse</td>
+              </tr>
+              <tr>
+                <td class="semestre">Ingénieur</td>
+                <td>
+                  Programmation Web · Python avancé · Mathématiques pour
+                  l'informatique
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section>
+          <h2>TP &amp; projets réalisés</h2>
+          <div class="cartes">
+            <article class="carte">
+              <h3>Gestion de notes</h3>
+              <p>Programme en C : tableaux et structures.</p>
+            </article>
+            <article class="carte">
+              <h3>Gestion d'une bibliothèque</h3>
+              <p>Conception d'une base de données SQL.</p>
+            </article>
+            <article class="carte">
+              <h3>Application mobile</h3>
+              <p>Projet de programmation mobile.</p>
+              <a class="btn" href="fichiers/my_application_xo.zip" download
+                >⬇ Télécharger</a
+              >
+            </article>
+            <article class="carte">
+              <h3>Gestion de parking</h3>
+              <p>Projet Java.</p>
+              <a class="btn" href="fichiers/system_parking.zip" download
+                >⬇ Télécharger</a
+              >
+            </article>
+          </div>
+        </section>
+        <section>
+          <h2>Ma vidéo de présentation</h2>
+          <video controls width="480" preload="metadata">
+            <source src="videos/demo.mp4" type="video/mp4" />
+            Votre navigateur ne supporte pas la vidéo.
+          </video>
+        </section>
+      </main>
+    </div>
+    <footer class="pied">
+      <p>&copy; 2026 Adem · IIT · Programmation Web I</p>
+      <p><a href="#haut">↑ Retour en haut</a></p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

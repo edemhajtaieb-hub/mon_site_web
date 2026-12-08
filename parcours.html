@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parcours | Adem · Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="haut">
+    <header class="entete">
+      <a class="logo" href="index.html">Adem HadjTaieb</a>
+      <div class="outils">
+        <button id="themeBtn" type="button" aria-label="Changer de thème">
+          🌙
+        </button>
+        <button id="menuBtn" type="button" aria-label="Ouvrir le menu">
+          ☰
+        </button>
+      </div>
+    </header>
+    <div class="cadre">
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul>
+          <li>
+            <a href="index.html"><span aria-hidden="true">🏠</span> Accueil</a>
+          </li>
+          <li>
+            <a href="parcours.html" class="active" aria-current="page"
+              ><span aria-hidden="true">🎓</span> Parcours</a
+            >
+          </li>
+          <li>
+            <a href="competences.html"
+              ><span aria-hidden="true">🛠️</span> Compétences</a
+            >
+          </li>
+          <li>
+            <a href="stages.html"><span aria-hidden="true">💼</span> Stages</a>
+          </li>
+          <li>
+            <a href="evenements.html"
+              ><span aria-hidden="true">📅</span> Événements</a
+            >
+          </li>
+          <li>
+            <a href="matieres.html"
+              ><span aria-hidden="true">📚</span> Matières & projets</a
+            >
+          </li>
+          <li>
+            <a href="passions.html"
+              ><span aria-hidden="true">🎮</span> Passions</a
+            >
+          </li>
+          <li>
+            <a href="quizz.html"
+              ><span aria-hidden="true">❓</span> Quizz JavaScript</a
+            >
+          </li>
+          <li>
+            <a href="contact.html"
+              ><span aria-hidden="true">✉️</span> Contact</a
+            >
+          </li>
+          <li>
+            <a href="temoignage.html"
+              ><span aria-hidden="true">💬</span> Témoignage IIT</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <main>
+        <header class="titre-page">
+          <h1>Mon parcours académique</h1>
+          <p>De mon bac à l'école d'ingénieurs.</p>
+        </header>
+        <section>
+          <ol class="timeline">
+            <li>
+              <time datetime="2023">2023</time>
+              <article>
+                <h2>Baccalauréat — section informatique</h2>
+                <p>Lycée Hedi Chaker.</p>
+                <figure>
+                  <img
+                    src="images/bac.jpg"
+                    alt="Diplôme du baccalauréat"
+                    width="260"
+                  />
+                  <figcaption>Diplôme du baccalauréat</figcaption>
+                </figure>
+              </article>
+            </li>
+            <li>
+              <time datetime="2023">2023 – 2026</time>
+              <article>
+                <h2>Cycle licence</h2>
+                <p>Faculté des Sciences de l'Informatique, trois années :</p>
+                <ul>
+                  <li>1ère année · 2023-2024</li>
+                  <li>2ème année · 2024-2025</li>
+                  <li>3ème année · 2025-2026</li>
+                </ul>
+                <figure>
+                  <img
+                    src="images/diplome.jpg"
+                    alt="Diplôme de licence"
+                    width="260"
+                  />
+                  <figcaption>Diplôme de licence</figcaption>
+                </figure>
+              </article>
+            </li>
+            <li>
+              <time datetime="2026">2026 – 2027</time>
+              <article>
+                <h2>Cycle ingénieur — IIT</h2>
+                <p>1ère année Génie Informatique.</p>
+              </article>
+            </li>
+          </ol>
+        </section>
+        <section>
+          <h2>En un coup d'œil</h2>
+          <table>
+            <caption>
+              Récapitulatif du parcours
+            </caption>
+            <thead>
+              <tr>
+                <th>Période</th>
+                <th>Niveau</th>
+                <th>Établissement</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2023</td>
+                <td>Baccalauréat</td>
+                <td>Lycée Hedi Chaker</td>
+              </tr>
+              <tr>
+                <td>2023-2026</td>
+                <td>Licence</td>
+                <td>Faculté des Sciences de l'Informatique</td>
+              </tr>
+              <tr>
+                <td>2026-2027</td>
+                <td>1ère année GI</td>
+                <td>IIT</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    <footer class="pied">
+      <p>&copy; 2026 Adem · IIT · Programmation Web I</p>
+      <p><a href="#haut">↑ Retour en haut</a></p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

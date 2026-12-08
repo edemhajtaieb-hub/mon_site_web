@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quizz | Adem · Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="haut">
+    <header class="entete">
+      <a class="logo" href="index.html">Adem HadjTaieb</a>
+      <div class="outils">
+        <button id="themeBtn" type="button" aria-label="Changer de thème">
+          🌙
+        </button>
+        <button id="menuBtn" type="button" aria-label="Ouvrir le menu">
+          ☰
+        </button>
+      </div>
+    </header>
+    <div class="cadre">
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul>
+          <li>
+            <a href="index.html"><span aria-hidden="true">🏠</span> Accueil</a>
+          </li>
+          <li>
+            <a href="parcours.html"
+              ><span aria-hidden="true">🎓</span> Parcours</a
+            >
+          </li>
+          <li>
+            <a href="competences.html"
+              ><span aria-hidden="true">🛠️</span> Compétences</a
+            >
+          </li>
+          <li>
+            <a href="stages.html"><span aria-hidden="true">💼</span> Stages</a>
+          </li>
+          <li>
+            <a href="evenements.html"
+              ><span aria-hidden="true">📅</span> Événements</a
+            >
+          </li>
+          <li>
+            <a href="matieres.html"
+              ><span aria-hidden="true">📚</span> Matières &amp; projets</a
+            >
+          </li>
+          <li>
+            <a href="passions.html"
+              ><span aria-hidden="true">🎮</span> Passions</a
+            >
+          </li>
+          <li>
+            <a href="quizz.html" class="active" aria-current="page"
+              ><span aria-hidden="true">❓</span> Quizz</a
+            >
+          </li>
+          <li>
+            <a href="contact.html"
+              ><span aria-hidden="true">✉️</span> Contact</a
+            >
+          </li>
+          <li>
+            <a href="temoignage.html"
+              ><span aria-hidden="true">💬</span> Témoignage IIT</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <main>
+        <header class="titre-page">
+          <h1>Quizz : HTML et CSS</h1>
+          <p>Réponds aux 10 questions puis clique sur « Valider ».</p>
+        </header>
+        <section>
+          <form id="formQuizz">
+            <fieldset>
+              <legend>Question 1 : Que signifie HTML ?</legend>
+              <label
+                ><input type="radio" name="q1" value="0" /> HyperText Markup
+                Language</label
+              >
+              <label
+                ><input type="radio" name="q1" value="1" /> High Text Machine
+                Language</label
+              >
+              <label
+                ><input type="radio" name="q1" value="2" /> Home Tool Markup
+                Language</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>Question 2 : Quelle balise sert à créer un lien ?</legend>
+              <label
+                ><input type="radio" name="q2" value="0" /> &lt;link&gt;</label
+              >
+              <label
+                ><input type="radio" name="q2" value="1" /> &lt;a&gt;</label
+              >
+              <label
+                ><input type="radio" name="q2" value="2" /> &lt;href&gt;</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>Question 3 : Quelle balise est sémantique ?</legend>
+              <label
+                ><input type="radio" name="q3" value="0" /> &lt;div&gt;</label
+              >
+              <label
+                ><input type="radio" name="q3" value="1" /> &lt;span&gt;</label
+              >
+              <label
+                ><input type="radio" name="q3" value="2" />
+                &lt;header&gt;</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>Question 4 : Quelle balise affiche une image ?</legend>
+              <label
+                ><input type="radio" name="q4" value="0" /> &lt;img&gt;</label
+              >
+              <label
+                ><input type="radio" name="q4" value="1" /> &lt;image&gt;</label
+              >
+              <label
+                ><input type="radio" name="q4" value="2" />
+                &lt;picture&gt;</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>Question 5 : Que signifie CSS ?</legend>
+              <label
+                ><input type="radio" name="q5" value="0" /> Computer Style
+                Sheets</label
+              >
+              <label
+                ><input type="radio" name="q5" value="1" /> Cascading Style
+                Sheets</label
+              >
+              <label
+                ><input type="radio" name="q5" value="2" /> Creative Style
+                System</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>
+                Question 6 : Quelle balise crée la liste à puces ?
+              </legend>
+              <label
+                ><input type="radio" name="q6" value="0" /> &lt;ol&gt;</label
+              >
+              <label
+                ><input type="radio" name="q6" value="1" /> &lt;li&gt;</label
+              >
+              <label
+                ><input type="radio" name="q6" value="2" /> &lt;ul&gt;</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>
+                Question 7 : Quelle propriété CSS change la couleur du texte ?
+              </legend>
+              <label><input type="radio" name="q7" value="0" /> color</label>
+              <label
+                ><input type="radio" name="q7" value="1" /> font-color</label
+              >
+              <label
+                ><input type="radio" name="q7" value="2" /> text-style</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>Question 8 : Quelle balise crée un tableau ?</legend>
+              <label
+                ><input type="radio" name="q8" value="0" /> &lt;table&gt;</label
+              >
+              <label
+                ><input type="radio" name="q8" value="1" /> &lt;tab&gt;</label
+              >
+              <label
+                ><input type="radio" name="q8" value="2" /> &lt;grid&gt;</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>Question 9 : JavaScript s'exécute surtout dans :</legend>
+              <label
+                ><input type="radio" name="q9" value="0" /> Le navigateur</label
+              >
+              <label
+                ><input type="radio" name="q9" value="1" /> L'imprimante</label
+              >
+              <label
+                ><input type="radio" name="q9" value="2" /> Le clavier</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>
+                Question 10 : Quelle balise contient le menu de navigation ?
+              </legend>
+              <label
+                ><input type="radio" name="q10" value="0" /> &lt;menu&gt;</label
+              >
+              <label
+                ><input type="radio" name="q10" value="1" /> &lt;nav&gt;</label
+              >
+              <label
+                ><input type="radio" name="q10" value="2" />
+                &lt;navigate&gt;</label
+              >
+            </fieldset>
+            <button type="button" onclick="corriger()">Valider</button>
+          </form>
+          <div id="resultat"></div>
+        </section>
+      </main>
+    </div>
+    <footer class="pied">
+      <p>&copy; 2026 Adem · IIT · Programmation Web I</p>
+      <p><a href="#haut">↑ Retour en haut</a></p>
+    </footer>
+    <script src="app.js"></script>
+    <script src="quizz.js"></script>
+  </body>
+</html>
